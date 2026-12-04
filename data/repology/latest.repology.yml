@@ -1,3 +1,29 @@
+- repo: kali_rolling
+  subrepo: main
+  srcname: nerdlog
+  binnames:
+    - nerdlog
+  visiblename: nerdlog
+  version: 1.13.0
+  origversion: 1.13.0-1
+  status: newest
+  maintainers:
+    - daniel@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: nerdlog
+  binnames:
+    - nerdlog
+  visiblename: nerdlog
+  version: 1.13.0
+  origversion: 1.13.0-1
+  status: newest
+  maintainers:
+    - daniel@debian.org
+  categories:
+    - misc
 - repo: alpine_3_23
   subrepo: community
   srcname: nerdlog
@@ -114,19 +140,6 @@
     - daniel@debian.org
   categories:
     - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: nerdlog
-  binnames:
-    - nerdlog
-  visiblename: nerdlog
-  version: 1.13.0
-  origversion: 1.13.0-1
-  status: newest
-  maintainers:
-    - daniel@debian.org
-  categories:
-    - misc
 - repo: freebsd
   srcname: textproc/nerdlog
   binname: nerdlog
@@ -153,19 +166,6 @@
   origversion: null
   status: rolling
   summary: TUI log viewer with timeline histogram and no central server
-- repo: kali_rolling
-  subrepo: main
-  srcname: nerdlog
-  binnames:
-    - nerdlog
-  visiblename: nerdlog
-  version: 1.13.0
-  origversion: 1.13.0-1
-  status: newest
-  maintainers:
-    - daniel@debian.org
-  categories:
-    - misc
 - repo: macports
   srcname: sysutils/nerdlog
   binname: nerdlog
@@ -180,6 +180,17 @@
     - BSD
   categories:
     - sysutils
+- repo: nix_stable_26_11
+  srcname: nerdlog
+  visiblename: nerdlog
+  version: 1.13.0
+  origversion: null
+  status: newest
+  summary: Fast, remote-first, multi-host TUI log viewer with timeline histogram
+  maintainers:
+    - toki@toph.so
+  licenses:
+    - BSD-2-Clause
 - repo: nix_unstable
   srcname: nerdlog
   visiblename: nerdlog
