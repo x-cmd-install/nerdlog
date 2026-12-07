@@ -48,12 +48,12 @@ Total: **30,834** lines of code across **185** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-07 | 3 | 2 | 0 | 1 | 1 | 37 |
-| last180d | 2026-06-09 | 3 | 2 | 0 | 2 | 1 | 42 |
-| 360d | 2025-12-11 | 3 | 2 | 0 | 2 | 1 | 42 |
-| last720d | 2024-12-16 | 21 | 22 | 0 | 22 | 11 | 346 |
+| 30d | 2026-11-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-08 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-08 | 3 | 2 | 0 | 1 | 1 | 37 |
+| last180d | 2026-06-10 | 3 | 2 | 0 | 2 | 1 | 42 |
+| 360d | 2025-12-12 | 3 | 2 | 0 | 2 | 1 | 42 |
+| last720d | 2024-12-17 | 21 | 22 | 0 | 22 | 11 | 346 |
 
 ## Release assets
 
@@ -114,4 +114,4 @@ Install metadata for nerdlog lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T06:10:14Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T06:38:35Z._
