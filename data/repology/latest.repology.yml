@@ -1,29 +1,3 @@
-- repo: kali_rolling
-  subrepo: main
-  srcname: nerdlog
-  binnames:
-    - nerdlog
-  visiblename: nerdlog
-  version: 1.13.0
-  origversion: 1.13.0-1
-  status: newest
-  maintainers:
-    - daniel@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: nerdlog
-  binnames:
-    - nerdlog
-  visiblename: nerdlog
-  version: 1.13.0
-  origversion: 1.13.0-1
-  status: newest
-  maintainers:
-    - daniel@debian.org
-  categories:
-    - misc
 - repo: alpine_3_23
   subrepo: community
   srcname: nerdlog
@@ -71,6 +45,32 @@
   version: 1.10.0
   origversion: 1.10.0-r12
   status: outdated
+  summary: A fast, remote-first, multi-host log TUI, timeline histogram & no central server (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nerdlog
+  binname: nerdlog
+  visiblename: nerdlog
+  version: 1.13.0
+  origversion: 1.13.0-r1
+  status: newest
+  summary: A fast, remote-first, multi-host log TUI, timeline histogram & no central server
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nerdlog
+  binname: nerdlog-doc
+  visiblename: nerdlog-doc
+  version: 1.13.0
+  origversion: 1.13.0-r1
+  status: newest
   summary: A fast, remote-first, multi-host log TUI, timeline histogram & no central server (documentation)
   maintainers:
     - omni+alpine@hack.org
@@ -140,6 +140,19 @@
     - daniel@debian.org
   categories:
     - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: nerdlog
+  binnames:
+    - nerdlog
+  visiblename: nerdlog
+  version: 1.13.0
+  origversion: 1.13.0-1
+  status: newest
+  maintainers:
+    - daniel@debian.org
+  categories:
+    - misc
 - repo: freebsd
   srcname: textproc/nerdlog
   binname: nerdlog
@@ -166,6 +179,19 @@
   origversion: null
   status: rolling
   summary: TUI log viewer with timeline histogram and no central server
+- repo: kali_rolling
+  subrepo: main
+  srcname: nerdlog
+  binnames:
+    - nerdlog
+  visiblename: nerdlog
+  version: 1.13.0
+  origversion: 1.13.0-1
+  status: newest
+  maintainers:
+    - daniel@debian.org
+  categories:
+    - misc
 - repo: macports
   srcname: sysutils/nerdlog
   binname: nerdlog
