@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2314,
       "digest": "sha256:f5c85448c29d2cb07968b031ff58fecfd1187b3927b819307501ab05ecce3606",
-      "download_count": 25,
+      "download_count": 27,
       "created_at": "2026-10-03T11:18:24Z",
       "updated_at": "2026-10-03T11:18:24Z",
       "browser_download_url": "https://github.com/dimonomid/nerdlog/releases/download/v1.13.0/checksums.txt"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 3101636,
       "digest": "sha256:7502f2b54fa3e337855431bcb399caeecdb71f9867eb407b59fa0afe286691fc",
-      "download_count": 110,
+      "download_count": 114,
       "created_at": "2026-10-03T11:18:21Z",
       "updated_at": "2026-10-03T11:18:21Z",
       "browser_download_url": "https://github.com/dimonomid/nerdlog/releases/download/v1.13.0/nerdlog_1.13.0_darwin_amd64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 29697,
       "digest": "sha256:be1df7e1030cf210a9651c64e92448c7ee5a415e4ecef6a0bb73f852c8de5594",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-10-03T11:18:23Z",
       "updated_at": "2026-10-03T11:18:23Z",
       "browser_download_url": "https://github.com/dimonomid/nerdlog/releases/download/v1.13.0/nerdlog_1.13.0_darwin_amd64.tar.gz.sbom.json"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 2935770,
       "digest": "sha256:c102caf870a238adb29f7894a34830ecaa0b906c5150fdf73ab9dc6ff093cf88",
-      "download_count": 115,
+      "download_count": 119,
       "created_at": "2026-10-03T11:18:21Z",
       "updated_at": "2026-10-03T11:18:21Z",
       "browser_download_url": "https://github.com/dimonomid/nerdlog/releases/download/v1.13.0/nerdlog_1.13.0_darwin_arm64.tar.gz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 3180525,
       "digest": "sha256:0ff5eacbc0d1fa704ce357c1ed317acebc97cce4bd17feeec24723d4f2bd59e8",
-      "download_count": 199,
+      "download_count": 207,
       "created_at": "2026-10-03T11:18:21Z",
       "updated_at": "2026-10-03T11:18:22Z",
       "browser_download_url": "https://github.com/dimonomid/nerdlog/releases/download/v1.13.0/nerdlog_1.13.0_linux_amd64.tar.gz"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 2827368,
       "digest": "sha256:d397177a830e205f32557bd504f89e0ee5164afade6d2334e6f0692b429b5d4b",
-      "download_count": 46,
+      "download_count": 48,
       "created_at": "2026-10-03T11:18:22Z",
       "updated_at": "2026-10-03T11:18:23Z",
       "browser_download_url": "https://github.com/dimonomid/nerdlog/releases/download/v1.13.0/nerdlog_1.13.0_linux_arm64.tar.gz"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 2961763,
       "digest": "sha256:cef9f992874fd0ebafe111b0f9748b0db466999cd8b551e97c79d2539b8e68a9",
-      "download_count": 25,
+      "download_count": 27,
       "created_at": "2026-10-03T11:18:22Z",
       "updated_at": "2026-10-03T11:18:22Z",
       "browser_download_url": "https://github.com/dimonomid/nerdlog/releases/download/v1.13.0/nerdlog_1.13.0_linux_i386.tar.gz"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 3110361,
       "digest": "sha256:499d5dad9620eca4106ede54f180f125194dbfc45b0a524474f42d356761126c",
-      "download_count": 66,
+      "download_count": 68,
       "created_at": "2026-10-03T11:18:22Z",
       "updated_at": "2026-10-03T11:18:22Z",
       "browser_download_url": "https://github.com/dimonomid/nerdlog/releases/download/v1.13.0/nerdlog_1.13.0_windows_amd64.zip"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 2844541,
       "digest": "sha256:bd490e6b39803638509e10809405d5e4a94ed970ce70b809a5c19d4aa0ce6821",
-      "download_count": 30,
+      "download_count": 34,
       "created_at": "2026-10-03T11:18:20Z",
       "updated_at": "2026-10-03T11:18:21Z",
       "browser_download_url": "https://github.com/dimonomid/nerdlog/releases/download/v1.13.0/nerdlog_1.13.0_windows_arm64.zip"

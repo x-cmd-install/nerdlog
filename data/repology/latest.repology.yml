@@ -158,7 +158,7 @@
   binname: nerdlog
   visiblename: textproc/nerdlog
   version: 1.13.0
-  origversion: null
+  origversion: 1.13.0_1
   status: newest
   summary: Fast, multi-host TUI log viewer with timeline histogram
   maintainers:
