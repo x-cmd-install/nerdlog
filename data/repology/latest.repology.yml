@@ -311,3 +311,15 @@
     - daniel@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: nerdlog-bin
+  binname: nerdlog-bin
+  visiblename: nerdlog-bin
+  version: 1.10.0
+  origversion: 1.10.0-1
+  status: outdated
+  summary: 'Nerdlog: fast, remote-first, multi-host TUI log viewer with timeline histogram and no central server'
+  maintainers:
+    - loacker@aur
+  licenses:
+    - BSD-2-Clause
