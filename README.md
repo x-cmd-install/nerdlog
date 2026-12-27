@@ -38,7 +38,7 @@ Total: **30,834** lines of code across **185** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,602 · **Forks**: 40 · **Open issues**: 33 · **Contributors**: 2
+- **Stars**: 1,604 · **Forks**: 40 · **Open issues**: 33 · **Contributors**: 2
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **30,834** lines of code across **185** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-27 | 1 | 1 | 0 | 1 | 1 | 6 |
-| last180d | 2026-06-29 | 3 | 2 | 0 | 2 | 1 | 42 |
-| 360d | 2025-12-31 | 3 | 2 | 0 | 2 | 1 | 42 |
-| last720d | 2025-01-05 | 21 | 22 | 0 | 22 | 11 | 346 |
+| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-28 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-28 | 1 | 1 | 0 | 1 | 1 | 0 |
+| last180d | 2026-06-30 | 3 | 2 | 0 | 2 | 1 | 42 |
+| 360d | 2026-01-01 | 3 | 2 | 0 | 2 | 1 | 42 |
+| last720d | 2025-01-06 | 21 | 22 | 0 | 22 | 11 | 346 |
 
 ## Release assets
 
@@ -105,6 +105,19 @@ Total: **30,834** lines of code across **185** files in the top 5 languages.
 | [nerdlog_1.13.0_windows_i386.zip](https://github.com/dimonomid/nerdlog/releases/download/v1.13.0/nerdlog_1.13.0_windows_i386.zip) | 2.9 MiB | `native/win/x64` |
 | [nerdlog_1.13.0_windows_i386.zip.sbom.json](https://github.com/dimonomid/nerdlog/releases/download/v1.13.0/nerdlog_1.13.0_windows_i386.zip.sbom.json) | 30.0 KiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **26** distros on [repology.org](https://repology.org/project/nerdlog). **15** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.13.0` | ✅ latest |
+| Debian 14 | `1.13.0` | ✅ latest |
+| Ubuntu 26.04 LTS | `1.10.0` | ⚠️ outdated |
+| Homebrew | `1.13.0` | ✅ latest |
+| Nix unstable | `1.13.0` | ✅ latest |
+| Alpine edge | `1.13.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for nerdlog lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `nerdlog` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -114,4 +127,4 @@ Install metadata for nerdlog lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T04:51:53Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T04:39:41Z._
